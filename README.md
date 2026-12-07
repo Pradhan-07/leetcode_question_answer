@@ -171,6 +171,7 @@ The LeetHub v2 browser extension pushes each accepted submission here automatica
 | [0018-4sum](https://github.com/Pradhan-07/leetcode_question_answer/tree/main/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Pradhan-07/leetcode_question_answer/tree/main/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Pradhan-07/leetcode_question_answer/tree/main/0027-remove-element) |
+| [0061-rotate-list](https://github.com/Pradhan-07/leetcode_question_answer/tree/master/0061-rotate-list) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Pradhan-07/leetcode_question_answer/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0088-merge-sorted-array](https://github.com/Pradhan-07/leetcode_question_answer/tree/main/0088-merge-sorted-array) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Pradhan-07/leetcode_question_answer/tree/master/0160-intersection-of-two-linked-lists) |
@@ -193,6 +194,7 @@ The LeetHub v2 browser extension pushes each accepted submission here automatica
 | ------- |
 | [0002-add-two-numbers](https://github.com/Pradhan-07/leetcode_question_answer/tree/main/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/Pradhan-07/leetcode_question_answer/tree/main/0021-merge-two-sorted-lists) |
+| [0061-rotate-list](https://github.com/Pradhan-07/leetcode_question_answer/tree/master/0061-rotate-list) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Pradhan-07/leetcode_question_answer/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Pradhan-07/leetcode_question_answer/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Pradhan-07/leetcode_question_answer/tree/master/0160-intersection-of-two-linked-lists) |
