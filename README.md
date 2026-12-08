@@ -59,6 +59,7 @@ The LeetHub v2 browser extension pushes each accepted submission here automatica
 | [0493-reverse-pairs](https://github.com/Pradhan-07/leetcode_question_answer/tree/main/0493-reverse-pairs) |
 | [0704-binary-search](https://github.com/Pradhan-07/leetcode_question_answer/tree/main/0704-binary-search) |
 | [0819-most-common-word](https://github.com/Pradhan-07/leetcode_question_answer/tree/main/0819-most-common-word) |
+| [2326-spiral-matrix-iv](https://github.com/Pradhan-07/leetcode_question_answer/tree/master/2326-spiral-matrix-iv) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Pradhan-07/leetcode_question_answer/tree/main/3875-construct-uniform-parity-array-i) |
 ## Hash Table
 |  |
@@ -185,6 +186,7 @@ The LeetHub v2 browser extension pushes each accepted submission here automatica
 | ------- |
 | [0064-minimum-path-sum](https://github.com/Pradhan-07/leetcode_question_answer/tree/main/0064-minimum-path-sum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Pradhan-07/leetcode_question_answer/tree/main/0240-search-a-2d-matrix-ii) |
+| [2326-spiral-matrix-iv](https://github.com/Pradhan-07/leetcode_question_answer/tree/master/2326-spiral-matrix-iv) |
 ## Trie
 |  |
 | ------- |
@@ -201,6 +203,7 @@ The LeetHub v2 browser extension pushes each accepted submission here automatica
 | [0237-delete-node-in-a-linked-list](https://github.com/Pradhan-07/leetcode_question_answer/tree/main/0237-delete-node-in-a-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Pradhan-07/leetcode_question_answer/tree/main/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Pradhan-07/leetcode_question_answer/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [2326-spiral-matrix-iv](https://github.com/Pradhan-07/leetcode_question_answer/tree/master/2326-spiral-matrix-iv) |
 ## Stack
 |  |
 | ------- |
@@ -223,6 +226,10 @@ The LeetHub v2 browser extension pushes each accepted submission here automatica
 | ------- |
 | [0002-add-two-numbers](https://github.com/Pradhan-07/leetcode_question_answer/tree/main/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/Pradhan-07/leetcode_question_answer/tree/main/0021-merge-two-sorted-lists) |
+## Simulation
+|  |
+| ------- |
+| [2326-spiral-matrix-iv](https://github.com/Pradhan-07/leetcode_question_answer/tree/master/2326-spiral-matrix-iv) |
 <!---LeetCode Topics End-->
 
 ## Author
