@@ -12,18 +12,18 @@ class Solution {
 public:
     vector<vector<int>> spiralMatrix(int m, int n, ListNode* head) {
         vector<vector<int>> arr(m,vector<int>(n,-1));
-        int minr = 0,maxr = m-1;
+        int minro = 0,maxro = m-1;
         int minc = 0,maxc = n-1;
         ListNode* temp = head;
         while(temp!=NULL){
             for(int j = minc;j<=maxc;j++){
                 if(temp==NULL)break;
-                arr[minr][j] = temp->val;
+                arr[minro][j] = temp->val;
                 temp = temp->next;
             }
-            minr++;
+            minro++;
             if(temp==NULL)break;
-            for(int i = minr;i<=maxr;i++){
+            for(int i = minro;i<=maxro;i++){
                 if(temp==NULL)break;
                 arr[i][maxc] = temp->val;
                 temp = temp->next;
@@ -32,12 +32,12 @@ public:
             if(temp==NULL)break;
             for(int j = maxc;j>=minc;j--){
                 if(temp==NULL)break;
-                arr[maxr][j] = temp->val;
+                arr[maxro][j] = temp->val;
                 temp = temp->next;
             }
-            maxr--;
+            maxro--;
             if(temp==NULL)break;
-            for(int i = maxr;i>=minr;i--){
+            for(int i = maxro;i>=minro;i--){
                 if(temp==NULL)break;
                 arr[i][minc] = temp->val;
                 temp = temp->next;
