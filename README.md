@@ -6,14 +6,14 @@ My LeetCode solutions in C++, synced automatically from my LeetCode account with
 
 | Difficulty | Solved |
 | ---------- | ------ |
-| Easy | 24 |
+| Easy | 25 |
 | Medium | 17 |
 | Hard | 2 |
-| **Total** | **43** |
+| **Total** | **44** |
 
 ## What's inside
 
-- **43 problems, all in C++** — arrays, strings, linked lists, dynamic programming, binary search, backtracking, sorting, hash tables and more.
+- **44 problems, all in C++** — arrays, strings, linked lists, dynamic programming, binary search, backtracking, sorting, hash tables and more.
 - Every folder is named `<number>-<slug>` (e.g. `0001-two-sum`) and contains:
   - `<number>-<slug>.cpp` — the accepted solution as a LeetCode `Solution` class
   - `README.md` — the problem statement, examples and difficulty
