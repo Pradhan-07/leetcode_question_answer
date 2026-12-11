@@ -10,9 +10,9 @@
  */
 class Solution {
 public:
-    ListNode* deleteDuplicates(ListNode* head) {
-        ListNode* i = head;
-        ListNode* j = head;
+    ListNode* deleteDuplicates(ListNode* h) {
+        ListNode* i = h;
+        ListNode* j = h;
         while(j!=NULL){
             if(i->val == j->val) j=j->next;
             else{
@@ -21,7 +21,7 @@ public:
             }
         }
         if(i!=NULL)i->next = NULL;
-        return head;
+        return h;
 
     }
 };
